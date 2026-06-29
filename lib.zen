@@ -1,0 +1,50 @@
+string const APP_NAME = "Zen Banking"
+string const VERSION = "1.0.0"
+
+double interestRate = 7.5
+int maxAccounts = 1000
+
+struct User {
+    name string
+    age int
+    balance double
+}
+
+struct Bank {
+    name string
+    user int
+}
+
+fn add(int a, int b) int {
+    return a + b
+}
+
+fn sub(int a, int b) int {
+    return a - b
+}
+
+fn greet(string name) string {
+    return "Hello " + name
+}
+
+fn isAdult(int age) bool {
+    return age >= 18
+}
+
+fn getPi() double {
+    return 3.1415926535
+}
+
+export (
+    APP_NAME,
+    VERSION,
+    interestRate,
+    maxAccounts,
+    User,
+    Bank,
+    add,
+    sub,
+    greet,
+    isAdult,
+    getPi
+)
